@@ -8,7 +8,7 @@
 <h3 align="center">🚀 Full-Stack Developer | MEVN / MERN | Freelancer</h3>
 
 <p align="center">
-  <a href="https://rami-web-04e9.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-2EA3F2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://rami-ahmed-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-2EA3F2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="mailto:ramiahmet68@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://instagram.com/ramiahmed.68"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
   <a href="https://github.com/Rami-Ahmed68"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -79,7 +79,7 @@
     <td width="50%">
       <h4>🌐 Personal Portfolio</h4>
       <p>Full-stack personal portfolio and CV website.</p>
-      <sub><b>Stack:</b> MEVN &nbsp;|&nbsp; <a href="https://rami-web-04e9.onrender.com/">Live Site</a></sub>
+      <sub><b>Stack:</b> MEVN &nbsp;|&nbsp; <a href="https://rami-ahmed-portfolio.onrender.com/">Live Site</a></sub>
     </td>
   </tr>
 </table>
